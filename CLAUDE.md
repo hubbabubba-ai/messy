@@ -167,7 +167,7 @@ Never use: *journey*, *unlock*, *unleash*, *supercharge*, *empower* (as filler),
 
 No build or test tooling exists yet. When code is added:
 
-1. Update this file with actual commands: build, test, lint, run-dev, run-single-test.
+   1. Update this file with actual commands: build, test, lint, run-dev, run-single-test.
 2. Add a short architecture overview for what has actually been built (distinct from the planned architecture above).
 3. Replace `blank.yml` with real CI — do not extend the placeholder.
 4. Scope `static.yml` to a build output directory rather than the whole repo root.
